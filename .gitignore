@@ -1,0 +1,12 @@
+# paulziegler16 local ignores (9b5a6b)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+*.log
+coverage.xml
